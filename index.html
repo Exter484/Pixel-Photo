@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Pixel Art Photography Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#25f46a",
+                        "accent-magenta": "#ff00ff",
+                        "accent-cyan": "#00ffff",
+                        "accent-yellow": "#f0db4f",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#0a0d0b",
+                        "surface-dark": "#111813",
+                        "border-dark": "#28392e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark min-h-screen text-slate-900 text-white font-display overflow-x-hidden">
+    <!-- CRT Overlay -->
+    <div class="crt-overlay fixed inset-0 z-50"></div>
+    
+    <!-- Layout Container -->
+    <div class="layout-container flex h-full grow flex-col">
+        <!-- Navigation Header -->
+        <div class="px-4 lg:px-40 flex justify-center py-5">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-6 py-3 bg-surface-dark/80 backdrop-blur-sm rounded-t">
+                    <div class="flex items-center gap-4 text-primary">
+                        <div class="size-6">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-white text-lg font-bold leading-tight tracking-[0.1em]">PIXEL PORTFOLIO</h2>
+                    </div>
+                    <div class="flex flex-1 justify-end gap-8">
+                        <nav class="hidden md:flex items-center gap-9">
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="index.html">HOME</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="pages/portfolio.html">PORTFOLIO</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="pages/about.html">ABOUT</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="pages/contact.html">CONTACT</a>
+                        </nav>
+                        <button class="menu-button flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded bg-primary text-background-dark h-10 px-4 text-sm font-bold leading-normal tracking-[0.05em] hover:brightness-110 transition-all">
+                            <span class="truncate">MENU</span>
+                        </button>
+                    </div>
+                </header>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <main class="px-4 lg:px-40 flex flex-1 justify-center py-5">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1 gap-6">
+                <section class="text-center py-16">
+                    <h1 class="text-5xl md:text-6xl font-black text-primary mb-6 tracking-tighter">PIXEL ART PHOTOGRAPHY</h1>
+                    <p class="text-xl text-white mb-10 max-w-2xl mx-auto">Capturing moments with an 8-bit aesthetic. Explore my retro-inspired photography portfolio.</p>
+                    <div class="flex justify-center gap-4">
+                        <a href="pages/portfolio.html" class="cta-button flex min-w-[150px] cursor-pointer items-center justify-center overflow-hidden rounded bg-primary text-background-dark h-12 px-6 text-base font-bold leading-normal tracking-[0.05em] hover:brightness-110 transition-all">
+                            <span class="truncate">VIEW PORTFOLIO</span>
+                        </a>
+                        <a href="pages/contact.html" class="cta-button-outline flex min-w-[150px] cursor-pointer items-center justify-center overflow-hidden rounded border-2 border-primary text-primary h-12 px-6 text-base font-bold leading-normal tracking-[0.05em] hover:bg-primary hover:text-background-dark transition-all">
+                            <span class="truncate">CONTACT ME</span>
+                        </a>
+                    </div>
+                </section>
+                
+                <!-- Featured Work Preview -->
+                <section class="mt-16">
+                    <h2 class="text-3xl font-bold text-white mb-8 text-center">FEATURED WORK</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="feature-card bg-surface-dark p-4 border-2 border-border-dark rounded-sm">
+                            <div class="aspect-video bg-gray-800 rounded-sm flex items-center justify-center">
+                                <span class="text-white text-lg">Nature Collection</span>
+                            </div>
+                            <h3 class="text-white font-bold mt-3">Retro Landscapes</h3>
+                            <p class="text-gray-400 text-sm mt-1">Pixel-perfect nature photography</p>
+                        </div>
+                        <div class="feature-card bg-surface-dark p-4 border-2 border-border-dark rounded-sm">
+                            <div class="aspect-video bg-gray-800 rounded-sm flex items-center justify-center">
+                                <span class="text-white text-lg">Urban Series</span>
+                            </div>
+                            <h3 class="text-white font-bold mt-3">City Pixels</h3>
+                            <p class="text-gray-400 text-sm mt-1">Metropolitan scenes in 8-bit style</p>
+                        </div>
+                        <div class="feature-card bg-surface-dark p-4 border-2 border-border-dark rounded-sm">
+                            <div class="aspect-video bg-gray-800 rounded-sm flex items-center justify-center">
+                                <span class="text-white text-lg">Portrait Gallery</span>
+                            </div>
+                            <h3 class="text-white font-bold mt-3">Character Studies</h3>
+                            <p class="text-gray-400 text-sm mt-1">People captured in retro style</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="px-4 lg:px-40 py-8 flex justify-center">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1 text-center text-gray-500 text-sm">
+                <p>© 2026 Pixel Art Photography Portfolio. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

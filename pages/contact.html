@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact: Save Point | Pixel Art Photography</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#25f46a",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#102216",
+                        "surface-dark": "#111813",
+                        "border-dark": "#28392e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark min-h-screen text-white font-display relative overflow-x-hidden">
+    <!-- Retro Scanline Overlay -->
+    <div class="fixed inset-0 scanlines z-50 pointer-events-none opacity-20"></div>
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Navigation -->
+            <div class="px-4 lg:px-40 flex justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                    <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-6 py-3 bg-surface-dark/80 backdrop-blur-sm rounded-t">
+                        <div class="flex items-center gap-4 text-primary">
+                            <div class="size-6">
+                                <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <h2 class="text-white text-lg font-bold leading-tight tracking-[0.1em]">PIXEL PORTFOLIO</h2>
+                        </div>
+                        <div class="flex flex-1 justify-end gap-8">
+                            <nav class="hidden md:flex items-center gap-9">
+                                <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="../index.html">HOME</a>
+                                <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="portfolio.html">PORTFOLIO</a>
+                                <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="about.html">ABOUT</a>
+                                <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors active" href="contact.html">CONTACT</a>
+                            </nav>
+                            <button class="menu-button flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded bg-primary text-background-dark h-10 px-4 text-sm font-bold leading-normal tracking-[0.05em] hover:brightness-110 transition-all">
+                                <span class="truncate">MENU</span>
+                            </button>
+                        </div>
+                    </header>
+                </div>
+            </div>
+
+            <!-- Page Heading -->
+            <div class="px-4 lg:px-40 py-8 flex justify-center">
+                <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                    <div class="flex flex-wrap justify-between gap-3 p-6 mt-8">
+                        <div class="flex min-w-72 flex-col gap-2">
+                            <p class="text-primary text-xs font-bold tracking-[0.2em] uppercase">Level 99 Photography</p>
+                            <h1 class="text-white text-5xl font-black leading-tight tracking-[-0.033em] uppercase italic">Contact: Save Point</h1>
+                            <p class="text-[#9cbaa6] text-base font-normal leading-normal max-w-md">Get in touch with the photographer. Your message will be securely transmitted.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Main Contact Interface (The Save Menu) -->
+            <main class="px-4 lg:px-40 flex flex-1 justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-[960px] flex-1 gap-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                        <!-- Contact Form -->
+                        <div class="bg-surface-dark p-8 border-4 border-border-dark rounded-sm">
+                            <h2 class="text-2xl font-black text-primary mb-6 tracking-wide">SEND MESSAGE</h2>
+                            
+                            <form id="contact-form" class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-300 mb-2" for="name">NAME</label>
+                                    <input class="w-full bg-[#1b271f] border-2 border-border-dark text-white px-4 py-3 focus:outline-none focus:border-primary transition-colors" id="name" name="name" placeholder="Enter your name" type="text" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-300 mb-2" for="email">EMAIL</label>
+                                    <input class="w-full bg-[#1b271f] border-2 border-border-dark text-white px-4 py-3 focus:outline-none focus:border-primary transition-colors" id="email" name="email" placeholder="Enter your email" type="email" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-300 mb-2" for="subject">SUBJECT</label>
+                                    <input class="w-full bg-[#1b271f] border-2 border-border-dark text-white px-4 py-3 focus:outline-none focus:border-primary transition-colors" id="subject" name="subject" placeholder="What's this about?" type="text" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-300 mb-2" for="message">MESSAGE</label>
+                                    <textarea class="w-full bg-[#1b271f] border-2 border-border-dark text-white px-4 py-3 h-32 focus:outline-none focus:border-primary transition-colors resize-none" id="message" name="message" placeholder="Type your message here..." required></textarea>
+                                </div>
+                                
+                                <div class="pt-4">
+                                    <button type="submit" class="w-full flex items-center justify-center rounded-none h-12 px-4 bg-primary text-[#111813] text-sm font-black leading-normal tracking-[0.1em] uppercase hover:bg-white transition-colors shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
+                                        TRANSMIT MESSAGE
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Contact Information -->
+                        <div class="space-y-8">
+                            <!-- Info Panel -->
+                            <div class="bg-surface-dark p-6 border-4 border-border-dark rounded-sm">
+                                <h2 class="text-xl font-black text-primary mb-4 tracking-wide">QUICK CONTACT</h2>
+                                
+                                <div class="space-y-4">
+                                    <div class="flex items-start gap-4">
+                                        <div class="bg-primary p-2 rounded-sm">
+                                            <span class="material-symbols-outlined text-background-dark">mail</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-white font-bold">EMAIL</h3>
+                                            <p class="text-gray-400">contact@pixelporfolio.example</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start gap-4">
+                                        <div class="bg-primary p-2 rounded-sm">
+                                            <span class="material-symbols-outlined text-background-dark">phone</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-white font-bold">PHONE</h3>
+                                            <p class="text-gray-400">+1 (555) 123-4567</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start gap-4">
+                                        <div class="bg-primary p-2 rounded-sm">
+                                            <span class="material-symbols-outlined text-background-dark">location_on</span>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-white font-bold">LOCATION</h3>
+                                            <p class="text-gray-400">San Francisco, CA</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Social Links -->
+                            <div class="bg-surface-dark p-6 border-4 border-border-dark rounded-sm">
+                                <h2 class="text-xl font-black text-primary mb-4 tracking-wide">SOCIAL MEDIA</h2>
+                                
+                                <div class="flex gap-4">
+                                    <a href="#" class="bg-[#1b271f] p-3 border-2 border-border-dark rounded-sm hover:border-primary transition-colors">
+                                        <span class="material-symbols-outlined text-white">photo_camera</span>
+                                    </a>
+                                    <a href="#" class="bg-[#1b271f] p-3 border-2 border-border-dark rounded-sm hover:border-primary transition-colors">
+                                        <span class="material-symbols-outlined text-white">tag</span>
+                                    </a>
+                                    <a href="#" class="bg-[#1b271f] p-3 border-2 border-border-dark rounded-sm hover:border-primary transition-colors">
+                                        <span class="material-symbols-outlined text-white">public</span>
+                                    </a>
+                                    <a href="#" class="bg-[#1b271f] p-3 border-2 border-border-dark rounded-sm hover:border-primary transition-colors">
+                                        <span class="material-symbols-outlined text-white">chat</span>
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <!-- Business Hours -->
+                            <div class="bg-surface-dark p-6 border-4 border-border-dark rounded-sm">
+                                <h2 class="text-xl font-black text-primary mb-4 tracking-wide">BUSINESS HOURS</h2>
+                                
+                                <div class="space-y-2">
+                                    <div class="flex justify-between">
+                                        <span class="text-gray-400">Monday-Friday</span>
+                                        <span class="text-white">9:00 AM - 6:00 PM</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-gray-400">Saturday</span>
+                                        <span class="text-white">10:00 AM - 4:00 PM</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-gray-400">Sunday</span>
+                                        <span class="text-white">Closed</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            
+            <!-- Footer -->
+            <footer class="px-4 lg:px-40 py-8 flex justify-center">
+                <div class="layout-content-container flex flex-col max-w-[960px] flex-1 text-center text-gray-500 text-sm">
+                    <p>© 2026 Pixel Art Photography Portfolio. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+    <script>
+        // Add form submission handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+
+            // Simple validation
+            if(name && email && subject && message) {
+                // Create mailto link with form data
+                const recipient = 'b.panupong107@gmail.com';
+                const mailSubject = encodeURIComponent(`Contact Form: ${subject}`);
+                const mailBody = encodeURIComponent(`From: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+
+                // Open email client
+                window.location.href = `mailto:${recipient}?subject=${mailSubject}&body=${mailBody}`;
+
+                // Show success message
+                alert(`Thank you ${name}! Your email client should open shortly to send your message. If it doesn't open, please manually send an email to b.panupong107@gmail.com`);
+
+                // Reset form
+                this.reset();
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+    </script>
+</body>
+</html>

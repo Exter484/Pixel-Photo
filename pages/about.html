@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About: Character Profile | Pixel Art Photography</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#25f46a",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#0a0d0b",
+                        "surface-dark": "#111813",
+                        "border-dark": "#28392e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark min-h-screen text-slate-900 text-white font-display overflow-x-hidden">
+    <div class="crt-overlay fixed inset-0 z-50"></div>
+    <div class="layout-container flex h-full grow flex-col">
+        <!-- Top Navigation -->
+        <div class="px-4 lg:px-40 flex justify-center py-5">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-6 py-3 bg-surface-dark/80 backdrop-blur-sm rounded-t">
+                    <div class="flex items-center gap-4 text-primary">
+                        <div class="size-6">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-white text-lg font-bold leading-tight tracking-[0.1em]">PIXEL PORTFOLIO</h2>
+                    </div>
+                    <div class="flex flex-1 justify-end gap-8">
+                        <nav class="hidden md:flex items-center gap-9">
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="../index.html">HOME</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="portfolio.html">PORTFOLIO</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors active" href="about.html">ABOUT</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="contact.html">CONTACT</a>
+                        </nav>
+                        <button class="menu-button flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded bg-primary text-background-dark h-10 px-4 text-sm font-bold leading-normal tracking-[0.05em] hover:brightness-110 transition-all">
+                            <span class="truncate">MENU</span>
+                        </button>
+                    </div>
+                </header>
+            </div>
+        </div>
+        
+        <main class="px-4 lg:px-40 flex flex-1 justify-center py-5">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1 gap-6">
+                <!-- Profile & Stats Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <!-- Character Portrait (Left) -->
+                    <div class="md:col-span-5 lg:col-span-4 flex flex-col gap-4">
+                        <div class="bg-surface-dark p-2 border-4 border-border-dark rounded-sm">
+                            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-sm border-2 border-primary/20" data-alt="8-bit pixel art style portrait of a photographer with a camera" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDMK3bvTJcbfBTK1aV6GkNzT2jwKiDtczLsiq_rYh-RW0AjjHSHE5nhe0tfvhI3dNegGdLtOnbiW6q3rWuhHI_HDzRk9D9MmKlRYW-j3X1frjiEvRgknXKDVbh1-N6C1Uafb-tGeQ7P4yY9K8c2mhkoan12Ug6PDRcHZ4ohyp1DyJMfeMvAubnbqsi5SW1ogSXPW-ZpLN4YZQ_IvFJiqJL8dVcaeXsOD0AROSwbTgAyoU2M_EEFgPMNXLopDkT86Oh9VGMex70DW0");'>
+                            </div>
+                        </div>
+                        
+                        <!-- Equipment Panel -->
+                        <div class="bg-surface-dark p-4 border-2 border-border-dark rounded-sm">
+                            <h3 class="text-primary text-sm font-bold tracking-[0.2em] uppercase mb-3">CURRENT GEAR</h3>
+                            <ul class="space-y-2">
+                                <li class="flex justify-between">
+                                    <span class="text-gray-400">Camera</span>
+                                    <span class="text-white">Retro DSLR Pro</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-gray-400">Lens</span>
+                                    <span class="text-white">Prime 50mm f/1.8</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-gray-400">Tripod</span>
+                                    <span class="text-white">Carbon Fiber Max</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-gray-400">Drone</span>
+                                    <span class="text-white">Sky Pilot X3</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Bio & Stats (Right) -->
+                    <div class="md:col-span-7 lg:col-span-8 flex flex-col gap-6">
+                        <div>
+                            <h1 class="text-4xl md:text-5xl font-black text-white mb-2">ALEX PHOTOGRAPHER</h1>
+                            <div class="flex items-center gap-4 mb-6">
+                                <span class="bg-primary text-background-dark text-xs font-black px-2 py-1 rounded-sm">LEVEL 99</span>
+                                <span class="text-gray-400">Professional Photographer</span>
+                            </div>
+                            
+                            <div class="prose prose-invert max-w-none">
+                                <p class="text-gray-300 mb-4">Welcome to my pixel-perfect world of photography! I'm Alex, a professional photographer with over 15 years of experience capturing moments through the lens. My unique approach combines traditional photography techniques with a retro, 8-bit aesthetic that gives my work a distinctive look.</p>
+                                
+                                <p class="text-gray-300 mb-4">My journey began in the early 2000s when I first picked up my grandfather's vintage film camera. Since then, I've traveled to over 50 countries, documenting diverse cultures, breathtaking landscapes, and compelling human stories.</p>
+                                
+                                <p class="text-gray-300">What sets my work apart is the fusion of classic composition with digital manipulation that mimics the charm of pixel art. Each photograph is carefully crafted to evoke nostalgia while telling a contemporary story.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Stats Section -->
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="bg-surface-dark p-4 border-2 border-border-dark rounded-sm text-center">
+                                <div class="text-3xl font-black text-primary">1250+</div>
+                                <div class="text-gray-400 text-sm">Photos Taken</div>
+                            </div>
+                            <div class="bg-surface-dark p-4 border-2 border-border-dark rounded-sm text-center">
+                                <div class="text-3xl font-black text-primary">50+</div>
+                                <div class="text-gray-400 text-sm">Countries Visited</div>
+                            </div>
+                            <div class="bg-surface-dark p-4 border-2 border-border-dark rounded-sm text-center">
+                                <div class="text-3xl font-black text-primary">89K</div>
+                                <div class="text-gray-400 text-sm">Social Followers</div>
+                            </div>
+                            <div class="bg-surface-dark p-4 border-2 border-border-dark rounded-sm text-center">
+                                <div class="text-3xl font-black text-primary">24</div>
+                                <div class="text-gray-400 text-sm">Awards Won</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skills Section -->
+                        <div class="mt-6">
+                            <h3 class="text-primary text-sm font-bold tracking-[0.2em] uppercase mb-4">SKILLS & SPECIALTIES</h3>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                                <div class="skill-item bg-surface-dark p-3 border border-border-dark rounded-sm text-center">
+                                    <div class="text-white text-sm font-bold">Landscape</div>
+                                    <div class="w-full bg-gray-700 rounded-full h-1.5 mt-2">
+                                        <div class="bg-primary h-1.5 rounded-full" style="width: 47.5%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item bg-surface-dark p-3 border border-border-dark rounded-sm text-center">
+                                    <div class="text-white text-sm font-bold">Portrait</div>
+                                    <div class="w-full bg-gray-700 rounded-full h-1.5 mt-2">
+                                        <div class="bg-primary h-1.5 rounded-full" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item bg-surface-dark p-3 border border-border-dark rounded-sm text-center">
+                                    <div class="text-white text-sm font-bold">Street</div>
+                                    <div class="w-full bg-gray-700 rounded-full h-1.5 mt-2">
+                                        <div class="bg-primary h-1.5 rounded-full" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item bg-surface-dark p-3 border border-border-dark rounded-sm text-center">
+                                    <div class="text-white text-sm font-bold">Macro</div>
+                                    <div class="w-full bg-gray-700 rounded-full h-1.5 mt-2">
+                                        <div class="bg-primary h-1.5 rounded-full" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item bg-surface-dark p-3 border border-border-dark rounded-sm text-center">
+                                    <div class="text-white text-sm font-bold">Night</div>
+                                    <div class="w-full bg-gray-700 rounded-full h-1.5 mt-2">
+                                        <div class="bg-primary h-1.5 rounded-full" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item bg-surface-dark p-3 border border-border-dark rounded-sm text-center">
+                                    <div class="text-white text-sm font-bold">Editing</div>
+                                    <div class="w-full bg-gray-700 rounded-full h-1.5 mt-2">
+                                        <div class="bg-primary h-1.5 rounded-full" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="px-4 lg:px-40 py-8 flex justify-center">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1 text-center text-gray-500 text-sm">
+                <p>© 2026 Pixel Art Photography Portfolio. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

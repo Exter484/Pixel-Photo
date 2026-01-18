@@ -1,0 +1,157 @@
+/* Global Styles */
+body {
+    font-family: "Space Grotesk", sans-serif;
+    background-image:
+        linear-gradient(rgba(37, 244, 106, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 244, 106, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Pixel Border Effect */
+.pixel-border {
+    box-shadow:
+        0 0 0 2px #111813,
+        0 0 0 4px #28392e;
+}
+
+/* CRT Overlay Effect */
+.crt-overlay {
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%), 
+                linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+}
+
+/* Scanlines Effect */
+.scanlines {
+    background: linear-gradient(
+        rgba(18, 16, 16, 0) 50%,
+        rgba(0, 0, 0, 0.1) 50%
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+}
+
+/* Blink Animation */
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.cursor-blink {
+    animation: blink 1s step-end infinite;
+}
+
+/* Neon Effects */
+.neon-cyan { 
+    box-shadow: 0 0 10px #00ffff33, inset 0 0 5px #00ffff33; 
+    border: 2px solid #00ffff; 
+}
+
+.neon-yellow { 
+    box-shadow: 0 0 10px #f0db4f33, inset 0 0 5px #f0db4f33; 
+    border: 2px solid #f0db4f; 
+}
+
+.neon-primary { 
+    box-shadow: 0 0 10px #25f46a33, inset 0 0 5px #25f46a33; 
+    border: 2px solid #25f46a; 
+}
+
+/* Pixel Border Variations */
+.pixel-border-thick {
+    box-shadow:
+        0 4px 0 0 #111813,
+        0 -4px 0 0 #111813,
+        4px 0 0 0 #111813,
+        -4px 0 0 0 #111813,
+        0 0 0 4px #25f46a;
+}
+
+.pixel-border-primary {
+    box-shadow:
+        0 -4px 0 0 #25f46a,
+        0 4px 0 0 #25f46a,
+        -4px 0 0 0 #25f46a,
+        4px 0 0 0 #25f46a;
+}
+
+/* Star Elements for Background */
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 0;
+    opacity: 0.8;
+}
+
+/* Button Hover Effects */
+.menu-button:hover {
+    transform: scale(1.05);
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+}
+
+.cta-button-outline:hover {
+    transform: translateY(-2px);
+}
+
+/* Card Hover Effects */
+.feature-card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* Navigation Link Effects */
+.nav-link.active {
+    color: #25f46a !important;
+    border-bottom: 2px solid #25f46a;
+}
+
+/* Dropdown Menu Styles */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 0.5rem;
+    width: 16rem;
+    background-color: #111813;
+    border: 2px solid #28392e;
+    border-radius: 0.125rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    z-index: 9999;
+}
+
+.dropdown-menu.hidden {
+    display: none;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: white;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.dropdown-menu a:hover {
+    background-color: #25f46a;
+    color: #0a0d0b;
+}
+
+/* Cursor Styles */
+.cursor-zoom-in {
+    cursor: zoom-in;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .layout-content-container {
+        padding: 0 1rem;
+    }
+
+    .feature-card {
+        margin-bottom: 1rem;
+    }
+}

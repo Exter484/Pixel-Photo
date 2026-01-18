@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Portfolio | Pixel Art Photography</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#25f46a",
+                        "accent-cyan": "#00ffff",
+                        "accent-yellow": "#f0db4f",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#0a0f0c",
+                        "surface-dark": "#111813",
+                        "border-dark": "#28392e",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark min-h-screen text-slate-900 text-white font-display overflow-x-hidden">
+    <div class="crt-overlay fixed inset-0 z-50"></div>
+    <div class="layout-container flex h-full grow flex-col">
+        <!-- TopNavBar Component -->
+        <div class="px-4 lg:px-40 flex justify-center py-5">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-6 py-3 bg-surface-dark/80 backdrop-blur-sm rounded-t relative">
+                    <div class="flex items-center gap-4 text-primary">
+                        <div class="size-6">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-white text-lg font-bold leading-tight tracking-[0.1em]">PIXEL PORTFOLIO</h2>
+                    </div>
+                    <div class="flex flex-1 justify-end gap-8">
+                        <nav class="hidden md:flex items-center gap-9">
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="../index.html">HOME</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors active" href="portfolio.html">PORTFOLIO</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="about.html">ABOUT</a>
+                            <a class="nav-link text-white/60 hover:text-white text-sm font-medium leading-normal transition-colors" href="contact.html">CONTACT</a>
+                        </nav>
+                        <button class="menu-button flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded bg-primary text-background-dark h-10 px-4 text-sm font-bold leading-normal tracking-[0.05em] hover:brightness-110 transition-all">
+                            <span class="truncate">MENU</span>
+                        </button>
+                    </div>
+                </header>
+            </div>
+        </div>
+        
+        <main class="px-4 lg:px-40 flex flex-1 justify-center py-5">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                <!-- PageHeading Component -->
+                <div class="w-full mb-12 flex flex-col md:flex-row justify-between items-end gap-6">
+                    <div class="flex flex-col gap-2">
+                        <h1 class="text-white text-5xl md:text-6xl font-black leading-none tracking-tighter">PORTFOLIO</h1>
+                        <p class="text-primary text-sm font-bold tracking-[0.2em] uppercase opacity-80">Explore my photography collections</p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
+                    <!-- Portfolio Item 1 -->
+                    <a id="nature" href="gallery.html?type=nature" class="portfolio-card group relative bg-surface-dark border-2 border-border-dark rounded-sm overflow-hidden transition-all hover:border-primary">
+                        <div class="aspect-video bg-gray-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1506260408121-e353d10b87c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Landscape Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white text-lg font-bold mb-1">Nature Collection</h3>
+                            <p class="text-gray-400 text-sm">Beautiful landscapes and wildlife</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 2 -->
+                    <a id="portrait" href="gallery.html?type=portrait" class="portfolio-card group relative bg-surface-dark border-2 border-border-dark rounded-sm overflow-hidden transition-all hover:border-primary">
+                        <div class="aspect-video bg-gray-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Portrait Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white text-lg font-bold mb-1">Portrait Series</h3>
+                            <p class="text-gray-400 text-sm">Character studies and people</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 3 -->
+                    <a id="urban" href="gallery.html?type=urban" class="portfolio-card group relative bg-surface-dark border-2 border-border-dark rounded-sm overflow-hidden transition-all hover:border-primary">
+                        <div class="aspect-video bg-gray-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Urban Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white text-lg font-bold mb-1">Urban Exploration</h3>
+                            <p class="text-gray-400 text-sm">City life and architecture</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 4 -->
+                    <a id="night" href="gallery.html?type=night" class="portfolio-card group relative bg-surface-dark border-2 border-border-dark rounded-sm overflow-hidden transition-all hover:border-primary">
+                        <div class="aspect-video bg-gray-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Night Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white text-lg font-bold mb-1">Night Scenes</h3>
+                            <p class="text-gray-400 text-sm">Low-light and astrophotography</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 5 -->
+                    <a id="macro" href="gallery.html?type=macro" class="portfolio-card group relative bg-surface-dark border-2 border-border-dark rounded-sm overflow-hidden transition-all hover:border-primary">
+                        <div class="aspect-video bg-gray-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Macro Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white text-lg font-bold mb-1">Macro Details</h3>
+                            <p class="text-gray-400 text-sm">Tiny worlds and close-ups</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Item 6 -->
+                    <a id="action" href="gallery.html?type=action" class="portfolio-card group relative bg-surface-dark border-2 border-border-dark rounded-sm overflow-hidden transition-all hover:border-primary">
+                        <div class="aspect-video bg-gray-800 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1542662565-7e4e66d9d8ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Action Photography" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white text-lg font-bold mb-1">Action Shots</h3>
+                            <p class="text-gray-400 text-sm">Motion and dynamic moments</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="px-4 lg:px-40 py-8 flex justify-center">
+            <div class="layout-content-container flex flex-col max-w-[960px] flex-1 text-center text-gray-500 text-sm">
+                <p>© 2026 Pixel Art Photography Portfolio. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+    <script>
+        // Scroll to section if URL contains a hash
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.location.hash) {
+                const targetId = window.location.hash.substring(1); // Remove the '#'
+                const targetElement = document.getElementById(targetId);
+
+                if (targetElement) {
+                    // Add a small delay to ensure the page is fully loaded
+                    setTimeout(function() {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }, 100);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
